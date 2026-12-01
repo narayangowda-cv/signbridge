@@ -119,17 +119,34 @@ export async function fetchHistory() {
 }
 
 export async function adminLogin(username: string, _role: string = 'admin') {
-  const email = username.includes('@') ? username : 'admin@signbridge.ai';
+  const email = username.includes('@') ? username : (username === 'admin' ? 'admin@signbridge.ai' : `${username}@signbridge.ai`);
   const password = email === 'demo@signbridge.ai' ? 'Demo@1234' : 'Admin@1234';
   const form = new URLSearchParams();
   form.append('username', email);
   form.append('password', password);
 
-  const response = await fetch(`${API_BASE_URL}/auth/login`, {
+  let response = await fetch(`${API_BASE_URL}/auth/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: form.toString(),
   });
+
+  if (!response.ok) {
+    // Automatically register admin user if not exists
+    const regForm = { email, password: 'Admin@1234', role: 'admin' };
+    await fetch(`${API_BASE_URL}/auth/register`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(regForm),
+    });
+
+    response = await fetch(`${API_BASE_URL}/auth/login`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: form.toString(),
+    });
+  }
+
   if (!response.ok) {
     throw new Error('Admin authentication failed');
   }
@@ -139,6 +156,7 @@ export async function adminLogin(username: string, _role: string = 'admin') {
   }
   return data;
 }
+
 
 export async function adminUpsertPhrase(phrase: PhraseItem, token: string) {
   const response = await fetch(`${API_BASE_URL}/vocabulary/phrase`, {

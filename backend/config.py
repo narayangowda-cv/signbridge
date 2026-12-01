@@ -1,4 +1,4 @@
-﻿import os
+import os
 from pathlib import Path
 from dotenv import load_dotenv
 
@@ -20,7 +20,7 @@ SQLITE_DB_PATH = os.getenv("SQLITE_DB_PATH", str(BASE_DIR / "backend" / "data" /
 AWS_REGION = os.getenv("AWS_REGION", "us-east-1")
 AWS_DYNAMODB_TABLE = os.getenv("AWS_DYNAMODB_TABLE", "")
 
-CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.70"))
+CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.65"))
 
 SEEDED_ISL_WORDS = [
     "hello", "water", "food", "help", "yes", "no",

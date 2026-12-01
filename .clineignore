@@ -1,0 +1,7 @@
+﻿node_modules/
+venv/
+.next/
+package-lock.json
+backend/pretrained_weights/
+data/
+models/

@@ -69,12 +69,12 @@ export default function SignToTextPage() {
         handLandmarker = await HandLandmarker.createFromOptions(vision, {
           baseOptions: { modelAssetPath: '/hand_landmarker.task', delegate: 'CPU' },
           runningMode: 'VIDEO',
-          numHands: 1,
+          numHands: 2,
           minHandDetectionConfidence: 0.4,
           minTrackingConfidence: 0.4,
         });
-        setStatusMsg('Camera & AI active');
-        setTranslation('Show your hand or train a custom action below');
+        setStatusMsg('Camera & AI active (Both Hands)');
+        setTranslation('Show one or two hands or train a custom action below');
 
         const detectLoop = async () => {
           if (cancelled || !videoRef.current || !handLandmarker) return;
@@ -82,24 +82,24 @@ export default function SignToTextPage() {
           const canvas = canvasRef.current;
           if (video.readyState >= 2 && video.videoWidth > 0) {
             const results = handLandmarker.detectForVideo(video, performance.now());
-            const firstHand = results.landmarks && results.landmarks.length > 0 ? results.landmarks[0] : null;
+            const hands = results.landmarks && results.landmarks.length > 0 ? results.landmarks : [];
             if (canvas) {
               canvas.width = video.videoWidth;
               canvas.height = video.videoHeight;
               const ctx = canvas.getContext('2d');
               if (ctx) {
                 ctx.clearRect(0, 0, canvas.width, canvas.height);
-                if (firstHand) {
+                for (const hand of hands) {
                   ctx.strokeStyle = isRecordingRef.current ? '#f59e0b' : '#38bdf8';
                   ctx.lineWidth = 3;
                   for (const [a, b] of HAND_CONNECTIONS) {
                     ctx.beginPath();
-                    ctx.moveTo(firstHand[a].x * canvas.width, firstHand[a].y * canvas.height);
-                    ctx.lineTo(firstHand[b].x * canvas.width, firstHand[b].y * canvas.height);
+                    ctx.moveTo(hand[a].x * canvas.width, hand[a].y * canvas.height);
+                    ctx.lineTo(hand[b].x * canvas.width, hand[b].y * canvas.height);
                     ctx.stroke();
                   }
                   ctx.fillStyle = '#34d399';
-                  for (const pt of firstHand) {
+                  for (const pt of hand) {
                     ctx.beginPath();
                     ctx.arc(pt.x * canvas.width, pt.y * canvas.height, 4, 0, 2 * Math.PI);
                     ctx.fill();
@@ -107,21 +107,24 @@ export default function SignToTextPage() {
                 }
               }
             }
-            if (firstHand) {
-              const coords = firstHand.map((p) => [p.x, p.y, p.z]);
-              if (isRecordingRef.current) recordedBatchRef.current.push(coords);
+            if (hands.length > 0) {
+              // Flatten all detected hands landmarks into single batch / frame array
+              const allLandmarksBatch = hands.map(h => h.map(p => [p.x, p.y, p.z]));
+              const flatCoords = allLandmarksBatch.flat();
+              if (isRecordingRef.current) recordedBatchRef.current.push(flatCoords);
+
               const now = Date.now();
               if (!isRecordingRef.current && now - lastPredictTime > 500) {
                 lastPredictTime = now;
                 try {
-                  const res = await predictGesture(coords);
+                  const res = await predictGesture(flatCoords);
                   if (res.prediction && res.prediction !== 'unknown') {
                     setPrediction(res.prediction.toUpperCase());
                     setConfidence(Math.round((res.confidence || 0.9) * 100));
                     setTranslation('Detected: ' + res.prediction.toUpperCase());
                   }
                 } catch (e: any) {
-                  setTranslation('Backend error: ' + (e?.message || 'Check port 8002'));
+                  setTranslation('Backend error: ' + (e?.message || 'Check port 8000'));
                 }
               }
             }

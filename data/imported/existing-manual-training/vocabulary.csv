@@ -1,0 +1,9 @@
+word,category,description,supported
+hello,greetings,Wave hand hello greeting,true
+water,needs,Sign for needing water or drinking,true
+food,needs,Sign for food or eating,true
+help,emergency,Sign for needing assistance or help,true
+yes,responses,Nodding or thumb sign for yes,true
+no,responses,Shaking head or finger sign for no,true
+thank_you,politeness,Sign for expressing gratitude,true
+medical,emergency,Sign for medical assistance or doctor,true

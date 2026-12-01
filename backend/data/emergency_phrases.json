@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sos_1",
+    "display_text": "I need help.",
+    "speech_text": "I need immediate help.",
+    "priority": "high",
+    "video": "help.mp4"
+  },
+  {
+    "id": "sos_2",
+    "display_text": "I need medical assistance.",
+    "speech_text": "I need immediate medical assistance or a doctor.",
+    "priority": "critical",
+    "video": "medical.mp4"
+  },
+  {
+    "id": "sos_3",
+    "display_text": "Please call emergency services.",
+    "speech_text": "Please call emergency services right away.",
+    "priority": "critical",
+    "video": "help.mp4"
+  },
+  {
+    "id": "sos_4",
+    "display_text": "I need water.",
+    "speech_text": "I need drinking water.",
+    "priority": "medium",
+    "video": "water.mp4"
+  }
+]

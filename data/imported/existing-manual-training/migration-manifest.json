@@ -1,0 +1,655 @@
+{
+  "migration_timestamp": "2026-12-01T05:52:30.233213Z",
+  "source_root": "E:\\signnova",
+  "destination_root": "E:\\signbridge",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "destination_path": ".gitignore",
+      "artifact_type": "other",
+      "byte_size": 56,
+      "sha256_source": "693a1e0a0534726a66c4132152f67f527944b6f41aecdd534c3a221b0c3363bd",
+      "sha256_destination": "693a1e0a0534726a66c4132152f67f527944b6f41aecdd534c3a221b0c3363bd",
+      "verified": true
+    },
+    {
+      "source_path": "BUILD_PROGRESS.md",
+      "destination_path": "BUILD_PROGRESS.md",
+      "artifact_type": "other",
+      "byte_size": 2118,
+      "sha256_source": "cb9db705e60d869335f73765f01fed340cf11bfd823fbc2dff1be79d28685192",
+      "sha256_destination": "cb9db705e60d869335f73765f01fed340cf11bfd823fbc2dff1be79d28685192",
+      "verified": true
+    },
+    {
+      "source_path": "README.md",
+      "destination_path": "README.md",
+      "artifact_type": "other",
+      "byte_size": 3081,
+      "sha256_source": "0ea548e3b086bf068d9278ccdcfc79eb579896473139a8002cb0f00c93d32bb4",
+      "sha256_destination": "0ea548e3b086bf068d9278ccdcfc79eb579896473139a8002cb0f00c93d32bb4",
+      "verified": true
+    },
+    {
+      "source_path": "serverless.yml",
+      "destination_path": "serverless.yml",
+      "artifact_type": "config",
+      "byte_size": 844,
+      "sha256_source": "0afa03b8512b2e4f3352153649864e6f21cc53c69698cf8130580c2d90431cb9",
+      "sha256_destination": "0afa03b8512b2e4f3352153649864e6f21cc53c69698cf8130580c2d90431cb9",
+      "verified": true
+    },
+    {
+      "source_path": "backend/.env",
+      "destination_path": "backend/.env",
+      "artifact_type": "other",
+      "byte_size": 878,
+      "sha256_source": "e1c01d5f7913cc9cb7635c9649d46dc4584d759b236e5c5a99ef11b3b5d643f6",
+      "sha256_destination": "e1c01d5f7913cc9cb7635c9649d46dc4584d759b236e5c5a99ef11b3b5d643f6",
+      "verified": true
+    },
+    {
+      "source_path": "backend/.env.example",
+      "destination_path": "backend/.env.example",
+      "artifact_type": "other",
+      "byte_size": 832,
+      "sha256_source": "3b15b330a95782abbc0d8c1d695c59186cd615ebf2746a9603e06ad8921084e1",
+      "sha256_destination": "3b15b330a95782abbc0d8c1d695c59186cd615ebf2746a9603e06ad8921084e1",
+      "verified": true
+    },
+    {
+      "source_path": "backend/config.py",
+      "destination_path": "backend/config.py",
+      "artifact_type": "code",
+      "byte_size": 1930,
+      "sha256_source": "c98a9f7bbec866bb5375890bb9db77043ee82e3836d67c85ab6b99e5f0995032",
+      "sha256_destination": "c98a9f7bbec866bb5375890bb9db77043ee82e3836d67c85ab6b99e5f0995032",
+      "verified": true
+    },
+    {
+      "source_path": "backend/main.py",
+      "destination_path": "backend/main.py",
+      "artifact_type": "code",
+      "byte_size": 6773,
+      "sha256_source": "05eee85a8fb250c94ccc02cf35ef9d0e10b01042c5f32f36aa15e726bb22b3cb",
+      "sha256_destination": "05eee85a8fb250c94ccc02cf35ef9d0e10b01042c5f32f36aa15e726bb22b3cb",
+      "verified": true
+    },
+    {
+      "source_path": "backend/requirements.txt",
+      "destination_path": "backend/requirements.txt",
+      "artifact_type": "other",
+      "byte_size": 149,
+      "sha256_source": "8b7598097a82cea6d66f2cf6d6e0659707c910a1b2bc868f689a339d44fb1d10",
+      "sha256_destination": "8b7598097a82cea6d66f2cf6d6e0659707c910a1b2bc868f689a339d44fb1d10",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/database.py",
+      "destination_path": "backend/core/database.py",
+      "artifact_type": "code",
+      "byte_size": 7276,
+      "sha256_source": "79b25c7b52efb058bc73039ffc3ac10b33fc2a885892edccefda6548070d2b74",
+      "sha256_destination": "79b25c7b52efb058bc73039ffc3ac10b33fc2a885892edccefda6548070d2b74",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/dynamic_trainer.py",
+      "destination_path": "backend/core/dynamic_trainer.py",
+      "artifact_type": "code",
+      "byte_size": 2602,
+      "sha256_source": "a5ca9d2824f295280d5d2c726301a01ccd258f939a7f307e787eab59b86fe649",
+      "sha256_destination": "a5ca9d2824f295280d5d2c726301a01ccd258f939a7f307e787eab59b86fe649",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/feature_extraction.py",
+      "destination_path": "backend/core/feature_extraction.py",
+      "artifact_type": "code",
+      "byte_size": 1689,
+      "sha256_source": "43d52cd87f299cc2f4c2dfef7004c947a9d97802f1c23063a0d5a3afa330b91a",
+      "sha256_destination": "43d52cd87f299cc2f4c2dfef7004c947a9d97802f1c23063a0d5a3afa330b91a",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/gesture_classifier.py",
+      "destination_path": "backend/core/gesture_classifier.py",
+      "artifact_type": "code",
+      "byte_size": 5753,
+      "sha256_source": "d1015acd12414a7f8c18e4b5462c417e3c60a34d2d6907111bd7c279da07f0b8",
+      "sha256_destination": "d1015acd12414a7f8c18e4b5462c417e3c60a34d2d6907111bd7c279da07f0b8",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/phrase_matching.py",
+      "destination_path": "backend/core/phrase_matching.py",
+      "artifact_type": "code",
+      "byte_size": 3604,
+      "sha256_source": "ead0651272174fa38ddeb54580cc225c3b1eefdbc9e7e2e7b3e4c9cf01e9d460",
+      "sha256_destination": "ead0651272174fa38ddeb54580cc225c3b1eefdbc9e7e2e7b3e4c9cf01e9d460",
+      "verified": true
+    },
+    {
+      "source_path": "backend/core/security.py",
+      "destination_path": "backend/core/security.py",
+      "artifact_type": "code",
+      "byte_size": 2341,
+      "sha256_source": "c9051a68d98fe0ed023a1cbc18aba19ff185d82b3d054a784d658e77ceb574bb",
+      "sha256_destination": "c9051a68d98fe0ed023a1cbc18aba19ff185d82b3d054a784d658e77ceb574bb",
+      "verified": true
+    },
+    {
+      "source_path": "backend/data/custom_landmarks.json",
+      "destination_path": "backend/data/custom_landmarks.json",
+      "artifact_type": "raw_dataset",
+      "byte_size": 551322,
+      "sha256_source": "c6cd3225b1cba6b0ddce8523c917e1a57e4ca945e5cd187ec1be836a9d5cc10c",
+      "sha256_destination": "c6cd3225b1cba6b0ddce8523c917e1a57e4ca945e5cd187ec1be836a9d5cc10c",
+      "verified": true
+    },
+    {
+      "source_path": "backend/data/emergency_phrases.json",
+      "destination_path": "backend/data/emergency_phrases.json",
+      "artifact_type": "raw_dataset",
+      "byte_size": 755,
+      "sha256_source": "a656f952d9540d3bd654f1aa622bcfc3f21923093b6323b0988a2e4634a23c65",
+      "sha256_destination": "a656f952d9540d3bd654f1aa622bcfc3f21923093b6323b0988a2e4634a23c65",
+      "verified": true
+    },
+    {
+      "source_path": "backend/data/phrases.json",
+      "destination_path": "backend/data/phrases.json",
+      "artifact_type": "raw_dataset",
+      "byte_size": 2570,
+      "sha256_source": "d57965150a59aecc070121089e5b7da42ed2b607a1c0777080d5043a93e6c041",
+      "sha256_destination": "d57965150a59aecc070121089e5b7da42ed2b607a1c0777080d5043a93e6c041",
+      "verified": true
+    },
+    {
+      "source_path": "backend/data/signbridge.db",
+      "destination_path": "backend/data/signbridge.db",
+      "artifact_type": "raw_dataset",
+      "byte_size": 24576,
+      "sha256_source": "657711dd329cf78f6e7e87857ce8926835db2d8a8e945329e165a7d6ab3c12ff",
+      "sha256_destination": "657711dd329cf78f6e7e87857ce8926835db2d8a8e945329e165a7d6ab3c12ff",
+      "verified": true
+    },
+    {
+      "source_path": "backend/data/vocabulary.csv",
+      "destination_path": "backend/data/vocabulary.csv",
+      "artifact_type": "raw_dataset",
+      "byte_size": 458,
+      "sha256_source": "c3d42bcd815fc9fdfb681f368824472118bb53be2e43763fee685bab9bac51ab",
+      "sha256_destination": "c3d42bcd815fc9fdfb681f368824472118bb53be2e43763fee685bab9bac51ab",
+      "verified": true
+    },
+    {
+      "source_path": "backend/models/gesture_model.pkl",
+      "destination_path": "backend/models/gesture_model.pkl",
+      "artifact_type": "model_weights",
+      "byte_size": 16177561,
+      "sha256_source": "e0b4bb3c11766586fda285e2d1c68a8af155c07524ec0a5d8acd62501b44971c",
+      "sha256_destination": "e0b4bb3c11766586fda285e2d1c68a8af155c07524ec0a5d8acd62501b44971c",
+      "verified": true
+    },
+    {
+      "source_path": "backend/models/model_metadata.json",
+      "destination_path": "backend/models/model_metadata.json",
+      "artifact_type": "model_weights",
+      "byte_size": 1011,
+      "sha256_source": "15d60cc6fce753d173ea97ed3e5fc7af189100d9b55855916c38e5125807535c",
+      "sha256_destination": "15d60cc6fce753d173ea97ed3e5fc7af189100d9b55855916c38e5125807535c",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/.gitattributes",
+      "destination_path": "backend/pretrained_weights/kairo_isl/.gitattributes",
+      "artifact_type": "other",
+      "byte_size": 1669,
+      "sha256_source": "3b95277e7c823de0132ea16b56220483dfcd7e5040083591e1a931a991395078",
+      "sha256_destination": "3b95277e7c823de0132ea16b56220483dfcd7e5040083591e1a931a991395078",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/isl_model_advanced.tflite",
+      "destination_path": "backend/pretrained_weights/kairo_isl/isl_model_advanced.tflite",
+      "artifact_type": "other",
+      "byte_size": 494372,
+      "sha256_source": "914c7609950af5e7cf97da31b9542f3b7b98af9b3b8af3c3e8196cf6cd0cf697",
+      "sha256_destination": "914c7609950af5e7cf97da31b9542f3b7b98af9b3b8af3c3e8196cf6cd0cf697",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/landmark_dataset_with_orientation.csv",
+      "destination_path": "backend/pretrained_weights/kairo_isl/landmark_dataset_with_orientation.csv",
+      "artifact_type": "other",
+      "byte_size": 77254059,
+      "sha256_source": "12d66a842ea865885f43c78f735f63cff65ca1f4d7178ccecca7b9fc8d48b65c",
+      "sha256_destination": "12d66a842ea865885f43c78f735f63cff65ca1f4d7178ccecca7b9fc8d48b65c",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/optimize_sign_assets.py",
+      "destination_path": "backend/pretrained_weights/kairo_isl/optimize_sign_assets.py",
+      "artifact_type": "code",
+      "byte_size": 3698,
+      "sha256_source": "c785223f8c12cca613837d83318498de33ba85a44abdf21226266978446eda60",
+      "sha256_destination": "c785223f8c12cca613837d83318498de33ba85a44abdf21226266978446eda60",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/prepare_local_sign_assets.py",
+      "destination_path": "backend/pretrained_weights/kairo_isl/prepare_local_sign_assets.py",
+      "artifact_type": "code",
+      "byte_size": 4050,
+      "sha256_source": "dd1bb8474fc6a14b9e19df41a1292f1df7c98687f7f897b27c77c024b4025351",
+      "sha256_destination": "dd1bb8474fc6a14b9e19df41a1292f1df7c98687f7f897b27c77c024b4025351",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/README.md",
+      "destination_path": "backend/pretrained_weights/kairo_isl/README.md",
+      "artifact_type": "other",
+      "byte_size": 152008,
+      "sha256_source": "1c32baeae3f025c3e91eb3a4f1599709f89a530f9d85646154c0891fe372bf8f",
+      "sha256_destination": "1c32baeae3f025c3e91eb3a4f1599709f89a530f9d85646154c0891fe372bf8f",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/test_full_model.py",
+      "destination_path": "backend/pretrained_weights/kairo_isl/test_full_model.py",
+      "artifact_type": "code",
+      "byte_size": 21378,
+      "sha256_source": "3137322f7503c6d9ac7091c053d6571f7207bf002d1af6862204e6869aa0c754",
+      "sha256_destination": "3137322f7503c6d9ac7091c053d6571f7207bf002d1af6862204e6869aa0c754",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/train_advanced_model.py",
+      "destination_path": "backend/pretrained_weights/kairo_isl/train_advanced_model.py",
+      "artifact_type": "code",
+      "byte_size": 38607,
+      "sha256_source": "3f761d639d3d1221c58f56e898b962a3fa6ca5436c55a27503480556d18fafa5",
+      "sha256_destination": "3f761d639d3d1221c58f56e898b962a3fa6ca5436c55a27503480556d18fafa5",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/classification_report_20260211_155639.txt",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/classification_report_20260211_155639.txt",
+      "artifact_type": "other",
+      "byte_size": 2869,
+      "sha256_source": "2c5b105ded00b187856aa8387e45e7728cb7ff9688e84072cc4dbd07362d3533",
+      "sha256_destination": "2c5b105ded00b187856aa8387e45e7728cb7ff9688e84072cc4dbd07362d3533",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_matrix.png",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_matrix.png",
+      "artifact_type": "other",
+      "byte_size": 357551,
+      "sha256_source": "9f9c6559112b6e9f884148f8048e74f6e01ea0e15510fdab91037818fa4f0a31",
+      "sha256_destination": "9f9c6559112b6e9f884148f8048e74f6e01ea0e15510fdab91037818fa4f0a31",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_matrix_20260211_155639.csv",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_matrix_20260211_155639.csv",
+      "artifact_type": "other",
+      "byte_size": 2697,
+      "sha256_source": "fbe8bc6212da07425cc38cc16efa61c21d9b8dbc85b1b023b84851c01ff54e57",
+      "sha256_destination": "fbe8bc6212da07425cc38cc16efa61c21d9b8dbc85b1b023b84851c01ff54e57",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_pairs_20260211_155639.csv",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/confusion_pairs_20260211_155639.csv",
+      "artifact_type": "other",
+      "byte_size": 92,
+      "sha256_source": "fc71f9a5c807c8feb8d490234a66adfabbd937812e6485c921401fffceaedb8a",
+      "sha256_destination": "fc71f9a5c807c8feb8d490234a66adfabbd937812e6485c921401fffceaedb8a",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/evaluation_metrics_20260211_155639.json",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/evaluation_metrics_20260211_155639.json",
+      "artifact_type": "config",
+      "byte_size": 531,
+      "sha256_source": "e3cafabbee0ece533030e3e8c55d4102e9c8ffb0a1f7d3a367f9545ad69cf6bc",
+      "sha256_destination": "e3cafabbee0ece533030e3e8c55d4102e9c8ffb0a1f7d3a367f9545ad69cf6bc",
+      "verified": true
+    },
+    {
+      "source_path": "backend/pretrained_weights/kairo_isl/evaluation_results/per_class_metrics_20260211_155639.csv",
+      "destination_path": "backend/pretrained_weights/kairo_isl/evaluation_results/per_class_metrics_20260211_155639.csv",
+      "artifact_type": "other",
+      "byte_size": 1007,
+      "sha256_source": "861ffc536241cf216cdda10bd65f7daa56c6fea625187b447282c1c41ed37428",
+      "sha256_destination": "861ffc536241cf216cdda10bd65f7daa56c6fea625187b447282c1c41ed37428",
+      "verified": true
+    },
+    {
+      "source_path": "backend/scripts/evaluate_model.py",
+      "destination_path": "backend/scripts/evaluate_model.py",
+      "artifact_type": "training_code",
+      "byte_size": 935,
+      "sha256_source": "4e749076dd5018cd9a7b09eba866c808aa471ebb259f0d84db5f3f70ce3e9c9a",
+      "sha256_destination": "4e749076dd5018cd9a7b09eba866c808aa471ebb259f0d84db5f3f70ce3e9c9a",
+      "verified": true
+    },
+    {
+      "source_path": "backend/scripts/train_from_csv.py",
+      "destination_path": "backend/scripts/train_from_csv.py",
+      "artifact_type": "training_code",
+      "byte_size": 3373,
+      "sha256_source": "656ac5ad318616015c30bdec7c04e6f6bf2c054b0b2b92fff58dbc1f1c747d2e",
+      "sha256_destination": "656ac5ad318616015c30bdec7c04e6f6bf2c054b0b2b92fff58dbc1f1c747d2e",
+      "verified": true
+    },
+    {
+      "source_path": "backend/scripts/train_model.py",
+      "destination_path": "backend/scripts/train_model.py",
+      "artifact_type": "training_code",
+      "byte_size": 2343,
+      "sha256_source": "b9bf17dec37dfbe62f33742be25877e198ddc0ec6de4edb4ed9a70ec88d7a4a9",
+      "sha256_destination": "b9bf17dec37dfbe62f33742be25877e198ddc0ec6de4edb4ed9a70ec88d7a4a9",
+      "verified": true
+    },
+    {
+      "source_path": "backend/tests/test_api.py",
+      "destination_path": "backend/tests/test_api.py",
+      "artifact_type": "code",
+      "byte_size": 4265,
+      "sha256_source": "24dc959c28ed8d40ff44d38ecd9108725ffeabc58262901601ae9fc519ab52a9",
+      "sha256_destination": "24dc959c28ed8d40ff44d38ecd9108725ffeabc58262901601ae9fc519ab52a9",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/.env.local",
+      "destination_path": "frontend/.env.local",
+      "artifact_type": "other",
+      "byte_size": 88,
+      "sha256_source": "0b19f2f72478dcae99533d8cbf4f1f1f7eabc52c8d08bc56be2826554cd7358e",
+      "sha256_destination": "0b19f2f72478dcae99533d8cbf4f1f1f7eabc52c8d08bc56be2826554cd7358e",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/.gitignore",
+      "destination_path": "frontend/.gitignore",
+      "artifact_type": "other",
+      "byte_size": 480,
+      "sha256_source": "207e265ff4901f9ad9f96d8ce08530e04f9fc600815472a66d0a446096d654cd",
+      "sha256_destination": "207e265ff4901f9ad9f96d8ce08530e04f9fc600815472a66d0a446096d654cd",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/AGENTS.md",
+      "destination_path": "frontend/AGENTS.md",
+      "artifact_type": "other",
+      "byte_size": 679,
+      "sha256_source": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
+      "sha256_destination": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/eslint.config.mjs",
+      "destination_path": "frontend/eslint.config.mjs",
+      "artifact_type": "other",
+      "byte_size": 483,
+      "sha256_source": "275a07c13fc7c83a652efcfa9fb6a207c451a2f5088e6793415ce44281285720",
+      "sha256_destination": "275a07c13fc7c83a652efcfa9fb6a207c451a2f5088e6793415ce44281285720",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/next-env.d.ts",
+      "destination_path": "frontend/next-env.d.ts",
+      "artifact_type": "code",
+      "byte_size": 303,
+      "sha256_source": "b8b3a344484b959af5e4e3fc1a1609dac3cb9ece0cdeb6c145be29bc4c491000",
+      "sha256_destination": "b8b3a344484b959af5e4e3fc1a1609dac3cb9ece0cdeb6c145be29bc4c491000",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/next.config.ts",
+      "destination_path": "frontend/next.config.ts",
+      "artifact_type": "code",
+      "byte_size": 266,
+      "sha256_source": "04356859e8bbf502ba18703313be312297a41440cf6f3e32d3a1e61b3091d3de",
+      "sha256_destination": "04356859e8bbf502ba18703313be312297a41440cf6f3e32d3a1e61b3091d3de",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/package-lock.json",
+      "destination_path": "frontend/package-lock.json",
+      "artifact_type": "config",
+      "byte_size": 257392,
+      "sha256_source": "bad967c9f5a96e71700d36feb5dce64c49b642bce3a7fd0cab443d55a9197bb4",
+      "sha256_destination": "bad967c9f5a96e71700d36feb5dce64c49b642bce3a7fd0cab443d55a9197bb4",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/package.json",
+      "destination_path": "frontend/package.json",
+      "artifact_type": "config",
+      "byte_size": 793,
+      "sha256_source": "b56d084f6f5d736ce30ed1c02784131c73edea34f490b8579abfe044ab8fc082",
+      "sha256_destination": "b56d084f6f5d736ce30ed1c02784131c73edea34f490b8579abfe044ab8fc082",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/postcss.config.mjs",
+      "destination_path": "frontend/postcss.config.mjs",
+      "artifact_type": "other",
+      "byte_size": 99,
+      "sha256_source": "d24b3c031036f744482e155c1c5a0ccdf553e1a3ad4f90d640ecfe4f4713bc48",
+      "sha256_destination": "d24b3c031036f744482e155c1c5a0ccdf553e1a3ad4f90d640ecfe4f4713bc48",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/README.md",
+      "destination_path": "frontend/README.md",
+      "artifact_type": "other",
+      "byte_size": 1450,
+      "sha256_source": "60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f",
+      "sha256_destination": "60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/tsconfig.json",
+      "destination_path": "frontend/tsconfig.json",
+      "artifact_type": "config",
+      "byte_size": 666,
+      "sha256_source": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "sha256_destination": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/favicon.ico",
+      "destination_path": "frontend/app/favicon.ico",
+      "artifact_type": "other",
+      "byte_size": 15086,
+      "sha256_source": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+      "sha256_destination": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/globals.css",
+      "destination_path": "frontend/app/globals.css",
+      "artifact_type": "other",
+      "byte_size": 311,
+      "sha256_source": "5e1a3a74b107e32fe02ddcb5ed4adec40bfc0603eecbb7ed5f20079a3e32f7df",
+      "sha256_destination": "5e1a3a74b107e32fe02ddcb5ed4adec40bfc0603eecbb7ed5f20079a3e32f7df",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/layout.tsx",
+      "destination_path": "frontend/app/layout.tsx",
+      "artifact_type": "code",
+      "byte_size": 719,
+      "sha256_source": "66664f58175ae99218248456ae33c50deb26f6d3b681d0c1914577ebdd7babfc",
+      "sha256_destination": "66664f58175ae99218248456ae33c50deb26f6d3b681d0c1914577ebdd7babfc",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/page.tsx",
+      "destination_path": "frontend/app/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 5145,
+      "sha256_source": "e13bdea50e0d0702eb9edfb48c8160e8f291ba38f83be318f509ec96d1e41a4e",
+      "sha256_destination": "e13bdea50e0d0702eb9edfb48c8160e8f291ba38f83be318f509ec96d1e41a4e",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/admin/page.tsx",
+      "destination_path": "frontend/app/admin/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 3834,
+      "sha256_source": "eae1de9725b2649fb5da70de7f10d1d4957cb85f2576f1a00d727a1b0b422f9e",
+      "sha256_destination": "eae1de9725b2649fb5da70de7f10d1d4957cb85f2576f1a00d727a1b0b422f9e",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/emergency/page.tsx",
+      "destination_path": "frontend/app/emergency/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 4178,
+      "sha256_source": "395821164979ce961ed6f3d79f263d2f5021b093a567408c72cff4960675eaf3",
+      "sha256_destination": "395821164979ce961ed6f3d79f263d2f5021b093a567408c72cff4960675eaf3",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/history/page.tsx",
+      "destination_path": "frontend/app/history/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 4677,
+      "sha256_source": "9b3bcb62dd23247f365024297be004560e544ca4e177cc40ce4e5285145bb45d",
+      "sha256_destination": "9b3bcb62dd23247f365024297be004560e544ca4e177cc40ce4e5285145bb45d",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/learn/page.tsx",
+      "destination_path": "frontend/app/learn/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 6114,
+      "sha256_source": "ecbbc091a2d3b908e60b6f317519b7524007ed494fcb2066b536d15a08e88e62",
+      "sha256_destination": "ecbbc091a2d3b908e60b6f317519b7524007ed494fcb2066b536d15a08e88e62",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/sign-to-text/page.tsx",
+      "destination_path": "frontend/app/sign-to-text/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 15566,
+      "sha256_source": "72675b244cc5d4599915e1b8811c1098b0bbb13126c528c82b87abea28d732e4",
+      "sha256_destination": "72675b244cc5d4599915e1b8811c1098b0bbb13126c528c82b87abea28d732e4",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/app/speech-to-sign/page.tsx",
+      "destination_path": "frontend/app/speech-to-sign/page.tsx",
+      "artifact_type": "code",
+      "byte_size": 9953,
+      "sha256_source": "e7bee6691455d7a93144d7cc4887ac0dc24e02823aa110283d3e2e60b867ffdb",
+      "sha256_destination": "e7bee6691455d7a93144d7cc4887ac0dc24e02823aa110283d3e2e60b867ffdb",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/lib/api.ts",
+      "destination_path": "frontend/lib/api.ts",
+      "artifact_type": "code",
+      "byte_size": 5622,
+      "sha256_source": "642d1770596b04899557a89c7afe5f51759941ea5c48198893d3f7a7463119b8",
+      "sha256_destination": "642d1770596b04899557a89c7afe5f51759941ea5c48198893d3f7a7463119b8",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/file.svg",
+      "destination_path": "frontend/public/file.svg",
+      "artifact_type": "other",
+      "byte_size": 391,
+      "sha256_source": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "sha256_destination": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/globe.svg",
+      "destination_path": "frontend/public/globe.svg",
+      "artifact_type": "other",
+      "byte_size": 1035,
+      "sha256_source": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "sha256_destination": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/hand_landmarker.task",
+      "destination_path": "frontend/public/hand_landmarker.task",
+      "artifact_type": "other",
+      "byte_size": 7819105,
+      "sha256_source": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "sha256_destination": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/next.svg",
+      "destination_path": "frontend/public/next.svg",
+      "artifact_type": "other",
+      "byte_size": 1375,
+      "sha256_source": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "sha256_destination": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/vercel.svg",
+      "destination_path": "frontend/public/vercel.svg",
+      "artifact_type": "other",
+      "byte_size": 128,
+      "sha256_source": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "sha256_destination": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/window.svg",
+      "destination_path": "frontend/public/window.svg",
+      "artifact_type": "other",
+      "byte_size": 385,
+      "sha256_source": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "sha256_destination": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/wasm/vision_wasm_internal.js",
+      "destination_path": "frontend/public/wasm/vision_wasm_internal.js",
+      "artifact_type": "other",
+      "byte_size": 345779,
+      "sha256_source": "764fb07ad0d585ce3e71fd6aa21bf47b8c466f16a72059c8d2e8e7cd4dab7652",
+      "sha256_destination": "764fb07ad0d585ce3e71fd6aa21bf47b8c466f16a72059c8d2e8e7cd4dab7652",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/wasm/vision_wasm_internal.wasm",
+      "destination_path": "frontend/public/wasm/vision_wasm_internal.wasm",
+      "artifact_type": "other",
+      "byte_size": 14665716,
+      "sha256_source": "225bc06c0f51a9cf31fea0e9e0b0243e9e01fb5ef332cc1a7fa6656dbdfdaabf",
+      "sha256_destination": "225bc06c0f51a9cf31fea0e9e0b0243e9e01fb5ef332cc1a7fa6656dbdfdaabf",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/wasm/vision_wasm_module_internal.js",
+      "destination_path": "frontend/public/wasm/vision_wasm_module_internal.js",
+      "artifact_type": "other",
+      "byte_size": 345813,
+      "sha256_source": "93b7b38a7cee301313dbbc575f618fd1c212614568e10a91bde2d90803ececc3",
+      "sha256_destination": "93b7b38a7cee301313dbbc575f618fd1c212614568e10a91bde2d90803ececc3",
+      "verified": true
+    },
+    {
+      "source_path": "frontend/public/wasm/vision_wasm_module_internal.wasm",
+      "destination_path": "frontend/public/wasm/vision_wasm_module_internal.wasm",
+      "artifact_type": "other",
+      "byte_size": 14665738,
+      "sha256_source": "a269e84b12aefc93c9d6a4d62b01f41e5434a9fa941533bb8e75b1e3d1669e46",
+      "sha256_destination": "a269e84b12aefc93c9d6a4d62b01f41e5434a9fa941533bb8e75b1e3d1669e46",
+      "verified": true
+    }
+  ]
+}

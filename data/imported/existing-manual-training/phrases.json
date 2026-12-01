@@ -1,0 +1,134 @@
+[
+  {
+    "id": "hello",
+    "display_text": "Hello",
+    "video": "hello.mp4",
+    "synonyms": [
+      "hi",
+      "greetings",
+      "hey"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "greetings"
+  },
+  {
+    "id": "water",
+    "display_text": "I need water",
+    "video": "water.mp4",
+    "synonyms": [
+      "drink",
+      "thirsty",
+      "water please",
+      "need water"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "needs"
+  },
+  {
+    "id": "food",
+    "display_text": "I need food",
+    "video": "food.mp4",
+    "synonyms": [
+      "eat",
+      "hungry",
+      "meal",
+      "food please",
+      "need food"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "needs"
+  },
+  {
+    "id": "help",
+    "display_text": "I need help",
+    "video": "help.mp4",
+    "synonyms": [
+      "assist",
+      "assistance",
+      "aid",
+      "help me"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "emergency"
+  },
+  {
+    "id": "medical",
+    "display_text": "I need medical assistance",
+    "video": "medical.mp4",
+    "synonyms": [
+      "doctor",
+      "hospital",
+      "medicine",
+      "nurse",
+      "emergency medical"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "emergency"
+  },
+  {
+    "id": "yes",
+    "display_text": "Yes",
+    "video": "yes.mp4",
+    "synonyms": [
+      "sure",
+      "correct",
+      "yep",
+      "agreed"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "responses"
+  },
+  {
+    "id": "no",
+    "display_text": "No",
+    "video": "no.mp4",
+    "synonyms": [
+      "negative",
+      "nope",
+      "incorrect",
+      "don't"
+    ],
+    "supported": true,
+    "isl_validated": true,
+    "category": "responses"
+  },
+  {
+    "id": "thank_you",
+    "display_text": "Thank you",
+    "video": "thank_you.mp4",
+    "synonyms": [
+      "thank you"
+    ],
+    "supported": true,
+    "isl_validated": false,
+    "category": "general"
+  },
+  {
+    "id": "admin_test",
+    "display_text": "Admin Test",
+    "video": "admin.mp4",
+    "synonyms": [
+      "admintest"
+    ],
+    "supported": true,
+    "isl_validated": false,
+    "category": "general"
+  },
+  {
+    "id": "e2e_test",
+    "display_text": "E2E Test Phrase",
+    "video": "test.mp4",
+    "synonyms": [
+      "e2e"
+    ],
+    "supported": true,
+    "isl_validated": false,
+    "category": "general"
+  }
+]
